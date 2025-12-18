@@ -34,13 +34,13 @@ This ensures that users receive dynamic and intelligent cooking assistance inste
 
 ## 🚀 Live Application
 
-🔗 Live URL: [https://your-live-app-link.vercel.app](https://cookmasterrecipesfun.vercel.app/)
+🔗 Live URL: [https://cookmasterrecipesfun.vercel.app/](https://cookmasterrecipesfun.vercel.app/)
 
 ---
 
 ## 💻 GitHub Repository
 
-🔗 GitHub Repo: [https://github.com/your-username/cookmaster-ai](https://github.com/your-username/cookmaster-ai)
+🔗 GitHub Repo: [https://github.com/hensi00/cookmasterrecipesfun](https://github.com/hensi00/cookmasterrecipesfun)
 
 ---
 
