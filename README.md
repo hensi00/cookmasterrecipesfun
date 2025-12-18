@@ -1,20 +1,63 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🍳 CookMaster – AI Powered Cooking Assistant
 
-# Run and deploy your AI Studio app
+## 📌 Project Overview
 
-This contains everything you need to run your app locally.
+CookMaster is an AI-powered cooking web application designed to help users discover delicious recipes and get real-time cooking guidance from a virtual AI chef. The app makes cooking simple, interactive, and personalized by using Google Gemini AI to answer user queries and suggest recipes based on preferences.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1Zww1b1CG9pWIXLz2l7UXqbhRcXMyFQzv
+The goal of CookMaster is to provide an easy-to-use platform where users can explore recipes and interact with AI for smart cooking assistance.
 
-## Run Locally
+---
 
-**Prerequisites:**  Node.js
+## ✨ Features
 
+* 📖 Browse a variety of cooking recipes
+* 🤖 Chat with an AI-powered virtual chef
+* 🥗 Get personalized recipe suggestions
+* 🧠 Ask cooking-related questions and tips
+* 🎨 Clean and user-friendly UI
+* 🌐 Fully responsive web application
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+---
+
+## 🤖 AI Usage
+
+CookMaster integrates **Google Gemini AI** as a virtual chef. The AI processes user input in real time and provides:
+
+* Personalized recipe recommendations
+* Cooking instructions and tips
+* Ingredient-based suggestions
+* Interactive conversational responses
+
+This ensures that users receive dynamic and intelligent cooking assistance instead of static or hardcoded answers.
+
+---
+
+## 🚀 Live Application
+
+🔗 Live URL: [https://your-live-app-link.vercel.app](https://cookmasterrecipesfun.vercel.app/)
+
+---
+
+## 💻 GitHub Repository
+
+🔗 GitHub Repo: [https://github.com/your-username/cookmaster-ai](https://github.com/your-username/cookmaster-ai)
+
+---
+
+## 🛠️ Tech Stack
+
+* React
+* TypeScript
+* Vite
+* Google Gemini AI
+* Tailwind CSS
+
+---
+
+## 📬 Submission Note
+
+This project is built and submitted as part of a **Buildathon / Hackathon**, showcasing real-world AI integration in a food-tech application.
+
+---
+
+✨ *Cook smarter with CookMaster!*
